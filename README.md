@@ -48,4 +48,4 @@ Cada tipo de herói realiza um ataque diferente:
 o mago atacou usando magia
 o guerreiro atacou usando espada
 o monge atacou usando artes marciais
-o ninja atacou usando shurikengit add .
+o ninja atacou usando shuriken
